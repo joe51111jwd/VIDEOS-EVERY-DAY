@@ -2,3 +2,26 @@ node_modules/
 .env*
 .vercel/
 out/
+
+# agent-framework baseline
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+venv/
+__pycache__/
+vendor/
+dist/
+build/
+coverage/
+.next/
+.cache/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+*.swp
